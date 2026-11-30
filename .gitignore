@@ -1,0 +1,8 @@
+# Compiled binary
+/go-api
+*.exe
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
